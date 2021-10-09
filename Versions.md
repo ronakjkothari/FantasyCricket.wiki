@@ -17,7 +17,7 @@ Version 1.0 is the first release of this project and it adds many of the core Fr
 ### Bug Fixes
 * No Bug Fixes as of Right Now
 
-## Feature Release of v1.1
+## **Release Documentation of v1.1**
 
 Version 1.1 includes the addition of a product landing page
 
